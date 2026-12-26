@@ -3,7 +3,7 @@ This repository contains a MATLAB-based simulation of a Joint Communication and 
 
 <p align="center">
   <img src="images/SAF.jpg"
-       width="550"
+       width="400"
        alt="Bistatic and Monostatic Range Geometry">
 </p>
 
@@ -13,7 +13,7 @@ This repository contains a MATLAB-based simulation of a Joint Communication and 
 
 <p align="center">
   <img src="images/DelayvsDoppler.png"
-       width="550"
+       width="400"
        alt="Bistatic and Monostatic Range Geometry">
 </p>
 
@@ -26,7 +26,7 @@ The modelled system utilizes a bistatic and monostatic sensing geometry. The bis
 
 <p align="center">
   <img src="images/Bistatic and Monostatic Localization Diagram.png"
-       width="800"
+       width="600"
        alt="Bistatic and Monostatic Range Geometry">
 </p>
 
@@ -40,7 +40,7 @@ The modelled system utilizes a bistatic and monostatic sensing geometry. The bis
 The Figure 2 shows the block diagram of the JCAS system. The composite signal received at the UE terminal is composed of the reference downlink communication signal, surveillance downlink signals reflected off the targets along the bistatic sensing path and surveillance uplink signals reflected off the targets along the monostatic sensing path. This received signal is processed for communication data recovery and at the same time, it is used to reconstruct the reference downlink signal. The reconstructed downlink signal is used together with the surveillance downlink signal to compute the Cross-Ambiguity Function (CAF) and perform target detection using Cell-Averaging Constant False Alarm Rate (CA-CFAR) detector on the Range-Doppler Map (RDM) for the bistatic chain. The surveillance uplink signal is similarly used alongside the local copy of the uplink signal available at the UE terminal to compute CAF and perform detection for the monostatic chain. The bistatic and monostatic results are fused to perform target/clutter localization.  
 
 <p align="center">
-  <img src="images/system block diagram.png" width="850" alt="Proposed 5G JCAS system block diagram">
+  <img src="images/system block diagram.png" width="700" alt="Proposed 5G JCAS system block diagram">
 </p>
 
 <p align="center">
