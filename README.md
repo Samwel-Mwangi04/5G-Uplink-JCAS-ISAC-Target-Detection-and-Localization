@@ -28,7 +28,8 @@ The Figure 2 shows the block diagram of the JCAS system. The composite signal re
 </p>
 
 # MATLAB Code
-The system is implemented on MATLAB and the files can be run in the following order:
+The system is implemented on MATLAB and the code files can be run in the following order:
 
-- `MainDL.m`
-- `MainUL.m`
+- `MainUL.m` - Runs the `powerBudgetAnalysis.m` function, generates the reference uplink signals, processed surveillance uplink signals and computes CAF for the monostatic sensing chain.
+- `MainDL.m` - Generates the reference downlink signals, processed surveillance downlink signals and computes CAF for the bistatic sensing chain.
+- 
