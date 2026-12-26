@@ -2,7 +2,7 @@
 This repository contains a MATLAB-based simulation of a Joint Communication and Sensing System (JCAS). The system utilizes both downlink and uplink signals generated using MATLAB 5G Toolbox on the n78 band using Time Division Duplexing (TDD), to perform both communication and sensing functions.
 
 <p align="center">
-  <img src="images/Bistatic and Monostatic Localization Diagram.png"
+  <img src="images/SAF.jpg"
        width="800"
        alt="Bistatic and Monostatic Range Geometry">
 </p>
@@ -12,7 +12,7 @@ This repository contains a MATLAB-based simulation of a Joint Communication and 
 </p>
 
 <p align="center">
-  <img src="images/Bistatic and Monostatic Localization Diagram.png"
+  <img src="images/DelayvsDoppler.png"
        width="800"
        alt="Bistatic and Monostatic Range Geometry">
 </p>
