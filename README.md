@@ -26,3 +26,9 @@ The Figure 2 shows the block diagram of the JCAS system. The composite signal re
 <p align="center">
   <b>Figure 2.</b> System block diagram of the 5G JCAS system
 </p>
+
+# MATLAB Code
+The system is implemented on MATLAB and the files can be run in the following order:
+
+- `MainDL.m`
+- `MainUL.m`
