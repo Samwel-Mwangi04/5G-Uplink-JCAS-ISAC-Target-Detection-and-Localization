@@ -14,3 +14,12 @@ The modelled system utilizes a bistatic and monostatic sensing geometry. The bis
   <b>Figure 1:</b> Geometric representation of bistatic
   and monostatic range measurements and possible target locations.
 </p>
+
+# System Block Diagram
+<p align="center">
+  <img src="images/system block diagram.png" width="850" alt="Proposed 5G JCAS system block diagram">
+</p>
+
+<p align="center">
+  <b>Figure 2.</b> System block diagram of the proposed 5G JCAS framework, illustrating communication processing and parallel bistatic and monostatic sensing chains.
+</p>
