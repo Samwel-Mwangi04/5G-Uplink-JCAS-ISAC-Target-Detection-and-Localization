@@ -15,11 +15,14 @@ The modelled system utilizes a bistatic and monostatic sensing geometry. The bis
   and monostatic range measurements and possible target locations.
 </p>
 
+The Figure 2 shows the block diagram of the JCAS system. The composite signal received at the UE terminal is composed of the reference downlink communication signal, surveillance downlink signals reflected off the targets along the bistatic sensing path and surveillance uplink signals reflected off the targets along the monostatic sensing path. This received signal is processed for communication data recovery and at the same time, it is used to reconstruct the reference downlink signal. The reconstructed downlink signal is used together with the surveillance downlink signal to compute the Cross-Ambiguity Function (CAF) and perform target detection using Cell-Averaging Constant False Alarm Rate (CA-CFAR) detector on the Range-Doppler Map (RDM) for the bistatic chain. The surveillance uplink signal is similarly used alongside the local copy of the uplink signal available at the UE terminal to compute CAF and perform detection for the monostatic chain. The bistatic and monostatic results are fused to perform target/clutter localization.  
+
+
 # System Block Diagram
 <p align="center">
   <img src="images/system block diagram.png" width="850" alt="Proposed 5G JCAS system block diagram">
 </p>
 
 <p align="center">
-  <b>Figure 2.</b> System block diagram of the proposed 5G JCAS framework, illustrating communication processing and parallel bistatic and monostatic sensing chains.
+  <b>Figure 2.</b> System block diagram of the 5G JCAS system
 </p>
