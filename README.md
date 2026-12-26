@@ -3,7 +3,7 @@ This repository contains a MATLAB-based simulation of a Joint Communication and 
 
 <p align="center">
   <img src="images/SAF.jpg"
-       width="800"
+       width="550"
        alt="Bistatic and Monostatic Range Geometry">
 </p>
 
@@ -13,7 +13,7 @@ This repository contains a MATLAB-based simulation of a Joint Communication and 
 
 <p align="center">
   <img src="images/DelayvsDoppler.png"
-       width="800"
+       width="550"
        alt="Bistatic and Monostatic Range Geometry">
 </p>
 
