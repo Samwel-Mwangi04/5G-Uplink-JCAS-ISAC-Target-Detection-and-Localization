@@ -1,2 +1,5 @@
 # 5G-JCAS-Joint-Communication-and-Sensing
-This repository contains MATLAB-based simulations and experiments for 5G Joint Communication and Sensing (JCAS), including OFDM waveform processing, synchronization, channel estimation, equalization, Doppler analysis, and sensing-communication coexistence studies.
+This repository contains a MATLAB-based simulation of a Joint Communication and Sensing System (JCAS). The system utilizes both downlink and uplink signals generated using MATLAB 5G Toolbox on the n78 band using Time Division Duplexing (TDD). 
+
+# System Geometry
+The modelled system utilizes a bistatic and monostatic sensing geometry. The bistatic geometry is an ellipse, with the base station/Transmitter (defined on the location 0,0 on the 2D cartesian plane) and the User Equipment (UE) (defined on the location 200,0 of the cartesian plane) being the foci. The monostatic geometry is realized using the user equipment. 2 targets at locations (150,50) and (60,160), and a clutter located at (100,100) have been studied. 
