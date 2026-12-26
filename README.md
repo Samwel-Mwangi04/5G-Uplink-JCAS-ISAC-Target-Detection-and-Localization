@@ -32,4 +32,7 @@ The system is implemented on MATLAB and the scripts can be run in the following 
 
 - `MainUL.m` - Runs the `powerBudgetAnalysis.m` function, generates the reference uplink signals, processed surveillance uplink signals and computes CAF for the monostatic sensing chain.
 - `MainDL.m` - Generates the reference downlink signals, processed surveillance downlink signals and computes CAF for the bistatic sensing chain.
-- 
+- `position.m` - Resolves the possible locations of the targets and clutter based on the ellipse-circle intersection points.
+- `CAFmonostaticdoppler.m` - Simulates Doppler effect on the propagated uplink signals using a motion model for the targets.
+- `CAFbistaticdoppler.m` - Simulates Doppler effect on the propagated downlink signals using a motion model for the targets.
+- `position2.m` - Resolves the new possible locations of the targets and clutter based on the new ellipse-circle intersection points, relative to the motion of the UE terminal and the targets.
