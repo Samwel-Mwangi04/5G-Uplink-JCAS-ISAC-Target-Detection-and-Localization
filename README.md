@@ -30,9 +30,10 @@ The Figure 2 shows the block diagram of the JCAS system. The composite signal re
 # MATLAB Code
 The system is implemented on MATLAB and the scripts can be run in the following order:
 
-- `MainUL.m` - Runs the `powerBudgetAnalysis.m` function, generates the reference uplink signals, processed surveillance uplink signals and computes CAF for the monostatic sensing chain.
-- `MainDL.m` - Generates the reference downlink signals, processed surveillance downlink signals and computes CAF for the bistatic sensing chain.
+- `MainUL.m` - Runs the `powerBudgetAnalysis.m` function, generates the reference uplink signals, processed surveillance uplink signals, computes CAF for the monostatic sensing chain and performs detection. 
+- `MainDL.m` - Generates the reference downlink signals, processed surveillance downlink signals, computes CAF for the bistatic sensing chain and performs detection.
 - `position.m` - Resolves the possible locations of the targets and clutter based on the ellipse-circle intersection points.
-- `CAFmonostaticdoppler.m` - Simulates Doppler effect on the propagated uplink signals using a motion model for the targets.
-- `CAFbistaticdoppler.m` - Simulates Doppler effect on the propagated downlink signals using a motion model for the targets.
+- `CAFmonostaticdoppler.m` - Simulates Doppler effect on the propagated uplink signals using a motion model for the targets, computes CAF and performs detection.
+- `CAFbistaticdoppler.m` - Simulates Doppler effect on the propagated downlink signals using a motion model for the targets, computes CAF and performs detection.
 - `position2.m` - Resolves the new possible locations of the targets and clutter based on the new ellipse-circle intersection points, relative to the motion of the UE terminal and the targets.
+- `communication_downlink.m` - Performs communication chain signal processing functions to recover the transmitted symbols and evaluates the quality of communication under sensing conditions.  
