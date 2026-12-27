@@ -59,19 +59,50 @@ The system is implemented on MATLAB and the scripts can be run in the following 
 - `communication_downlink.m` - Performs communication chain signal processing functions to recover the transmitted symbols and evaluates the quality of communication under sensing conditions.
 
 # Results
-### 5G JCAS System Architecture and Localization Geometry
+Figure 5 shows the Range-Doppler Map (RDM) of monostatic sensing using the uplink signals while Figure 6 shows the detections of bistatic sensing using the downlink signals. The markers in white represent target 1, markers in black represent target 2 while those in red represent the clutter.
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="images/uplinkmonostatic.png" width="100%" alt="Bistatic and monostatic range geometry">
+      <img src="images/uplinkmonostatic.png" width="100%" alt="monostatic RDM detections">
       <br>
-      <b>Figure 1:</b> Bistatic and monostatic range geometry.
+      <b>Figure 5:</b> Monostatic detections of targets and clutter
     </td>
     <td align="center" width="50%">
-      <img src="images/downlinkbistatic.png" width="100%" alt="5G JCAS system block diagram">
+      <img src="images/downlinkbistatic.png" width="100%" alt="bistatic RDM detections">
       <br>
-      <b>Figure 2:</b> Proposed 5G JCAS system architecture.
+      <b>Figure 6:</b> Bistatic detections of the targets and clutter
     </td>
   </tr>
 </table>
+
+## Target Detection Performance
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Monostatic Detection**
+
+| Detection | Range (m) | Doppler (Hz) | SNR (dB) |
+|:---|---:|---:|---:|
+| Target 1 | 78.07 | 310 | 19.02 |
+| Target 2 | 165.90 | -1080 | 17.34 |
+| Clutter | 141.50 | 30 | 19.21 |
+
+</td>
+<td width="50%" valign="top">
+
+**Bistatic Detection**
+
+| Detection | Range (m) | Doppler (Hz) | SNR (dB) |
+|:---|---:|---:|---:|
+| Target 1 | 68.31 | 660 | 24.87 |
+| Target 2 | 117.11 | -620 | 23.23 |
+| Clutter | 73.19 | 20 | 24.97 |
+
+</td>
+</tr>
+</table>
+
+**Table X.** Comparison of monostatic and bistatic target detection results in terms of estimated range, Doppler shift, and detection signal-to-noise ratio (SNR).
