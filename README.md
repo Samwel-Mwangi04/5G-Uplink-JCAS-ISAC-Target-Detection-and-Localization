@@ -113,10 +113,25 @@ Figure 7 shows the evolution of the bistatic and monostatic geometries (defined 
 
 <p align="center">
   <img src="images/localization.png"
-       width="400"
+       width="500"
        alt="Target Localization">
 </p>
 
 <p align="center">
   <b>Figure 7:</b> Target Localization
 </p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/QPSK.png" width="100%" alt="QPSK">
+      <br>
+      <b>Figure 8:</b> QPSK Modulation
+    </td>
+    <td align="center" width="50%">
+      <img src="images/256.png" width="100%" alt="256-QAM">
+      <br>
+      <b>Figure 6:</b> 256-QAM Modulation
+    </td>
+  </tr>
+</table>
