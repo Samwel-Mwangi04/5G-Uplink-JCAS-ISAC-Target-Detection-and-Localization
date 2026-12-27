@@ -107,3 +107,16 @@ Refer to the initial parameters of choice for the simulation in the code files r
 </table>
 
 **Table 1.** Monostatic and bistatic target detection results (range, Doppler shift, and detection signal-to-noise ratio (SNR)).
+
+# Localization
+Figure 7 shows the evolution of the bistatic and monostatic geometries (defined by the ellipse and circle respectively) over the observation window of 1 second for target 1.
+
+<p align="center">
+  <img src="images/localization.jpg"
+       width="400"
+       alt="Target Localization">
+</p>
+
+<p align="center">
+  <b>Figure 7:</b> Target Localization
+</p>
