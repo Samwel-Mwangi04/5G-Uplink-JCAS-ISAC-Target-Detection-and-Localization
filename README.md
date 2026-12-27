@@ -129,9 +129,9 @@ Figure 7 shows the evolution of the bistatic and monostatic geometries (defined 
       <b>Figure 8:</b> QPSK Modulation
     </td>
     <td align="center" width="50%">
-      <img src="images/256.png" width="100%" alt="256-QAM">
+      <img src="images/256.png" width="100%" alt="256">
       <br>
-      <b>Figure 6:</b> 256-QAM Modulation
+      <b>Figure 9:</b> 256-QAM Modulation
     </td>
   </tr>
 </table>
