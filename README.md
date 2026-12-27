@@ -122,7 +122,7 @@ Figure 7 shows the evolution of the bistatic and monostatic geometries (defined 
 </p>
 
 # Communication
-Figure 8 shows the constellation plot of the composite received signal while applying QPSK demodulation while Figure 9 shows the constellation plot of the signal while using 256-QAM demodulation. The symbols in the 256-QAM demodulation exhibited more spreading than in the QPSK demodulation.  
+The received composite signal was introduced to a Rayleigh fading channel. Figure 8 shows the constellation plot of this signal while applying QPSK demodulation while Figure 9 shows the constellation plot of the signal while using 256-QAM demodulation. The symbols in the 256-QAM demodulation exhibited more spreading than in the QPSK demodulation.  
 
 <table>
   <tr>
@@ -139,10 +139,12 @@ Figure 8 shows the constellation plot of the composite received signal while app
   </tr>
 </table>
 
+Figure 10 shows the BER vs SNR plot of the received composite signal after processing for different modulation schemes while Figure 11 shows the theoretical BER vs SNR plot for different modulation schemes for an ideal OFDM signal. 
+
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="images/BERActual.png" width="100%" alt="BERvsSNRActual">
+      <img src="images/BERActual.jpg" width="100%" alt="BERvsSNRActual">
       <br>
       <b>Figure 10:</b> BER vs SNR of implemented system
     </td>
