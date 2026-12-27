@@ -56,4 +56,22 @@ The system is implemented on MATLAB and the scripts can be run in the following 
 - `CAFmonostaticdoppler.m` - Simulates Doppler effect on the propagated uplink signals using a motion model for the targets, computes CAF and performs detection.
 - `CAFbistaticdoppler.m` - Simulates Doppler effect on the propagated downlink signals using a motion model for the targets, computes CAF and performs detection.
 - `position2.m` - Resolves the new possible locations of the targets and clutter based on the new ellipse-circle intersection points, relative to the motion of the UE terminal and the targets.
-- `communication_downlink.m` - Performs communication chain signal processing functions to recover the transmitted symbols and evaluates the quality of communication under sensing conditions.  
+- `communication_downlink.m` - Performs communication chain signal processing functions to recover the transmitted symbols and evaluates the quality of communication under sensing conditions.
+
+# Results
+### 5G JCAS System Architecture and Localization Geometry
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/uplinkmonostatic.png" width="100%" alt="Bistatic and monostatic range geometry">
+      <br>
+      <b>Figure 1:</b> Bistatic and monostatic range geometry.
+    </td>
+    <td align="center" width="50%">
+      <img src="images/downlinkbistatic.png" width="100%" alt="5G JCAS system block diagram">
+      <br>
+      <b>Figure 2:</b> Proposed 5G JCAS system architecture.
+    </td>
+  </tr>
+</table>
