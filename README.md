@@ -112,7 +112,7 @@ Refer to the initial parameters of choice for the simulation in the code files r
 Figure 7 shows the evolution of the bistatic and monostatic geometries (defined by the ellipse and circle respectively) over the observation window of 1 second for target 1.
 
 <p align="center">
-  <img src="images/localization.jpg"
+  <img src="images/localization.png"
        width="400"
        alt="Target Localization">
 </p>
