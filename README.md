@@ -59,7 +59,7 @@ The system is implemented on MATLAB and the scripts can be run in the following 
 - `communication_downlink.m` - Performs communication chain signal processing functions to recover the transmitted symbols and evaluates the quality of communication under sensing conditions.
 
 # Results
-Figure 5 shows the Range-Doppler Map (RDM) of monostatic sensing using the uplink signals while Figure 6 shows the detections of bistatic sensing using the downlink signals. The markers in white represent target 1, markers in black represent target 2 while those in red represent the clutter.
+Figure 5 shows the Range-Doppler Map (RDM) of monostatic sensing using the uplink signals while Figure 6 shows the detections of bistatic sensing using the downlink signals, for an observation window of 1 second. The markers in white represent target 1, markers in black represent target 2 while those in red represent the clutter.
 
 <table>
   <tr>
@@ -76,7 +76,7 @@ Figure 5 shows the Range-Doppler Map (RDM) of monostatic sensing using the uplin
   </tr>
 </table>
 
-## Target Detection Performance
+## Detection Summary (Refer to the initial parameters of choice for the simulation in the code files, which can be varied)
 
 <table>
 <tr>
@@ -105,4 +105,4 @@ Figure 5 shows the Range-Doppler Map (RDM) of monostatic sensing using the uplin
 </tr>
 </table>
 
-**Table X.** Comparison of monostatic and bistatic target detection results in terms of estimated range, Doppler shift, and detection signal-to-noise ratio (SNR).
+**Table 1.** Monostatic and bistatic target detection results (range, Doppler shift, and detection signal-to-noise ratio (SNR)).
