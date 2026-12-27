@@ -138,3 +138,18 @@ Figure 8 shows the constellation plot of the composite received signal while app
     </td>
   </tr>
 </table>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/QPSK.png" width="100%" alt="BERvsSNRActual">
+      <br>
+      <b>Figure 10:</b> BER vs SNR of implemented system
+    </td>
+    <td align="center" width="50%">
+      <img src="images/256.png" width="100%" alt="BERvsSNRTheoretical">
+      <br>
+      <b>Figure 11:</b> Theoretical BER vs SNR 
+    </td>
+  </tr>
+</table>
