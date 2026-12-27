@@ -121,15 +121,18 @@ Figure 7 shows the evolution of the bistatic and monostatic geometries (defined 
   <b>Figure 7:</b> Target Localization
 </p>
 
+# Communication
+Figure 8 shows the constellation plot of the composite received signal while applying QPSK demodulation while Figure 9 shows the constellation plot of the signal while using 256-QAM demodulation. The symbols in the 256-QAM demodulation exhibited more spreading than in the QPSK demodulation.  
+
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="images/QPSK.png" width="90%" alt="QPSK">
+      <img src="images/QPSK.png" width="100%" alt="QPSK">
       <br>
       <b>Figure 8:</b> QPSK Modulation
     </td>
     <td align="center" width="50%">
-      <img src="images/256.png" width="90%" alt="256">
+      <img src="images/256.png" width="100%" alt="256">
       <br>
       <b>Figure 9:</b> 256-QAM Modulation
     </td>
