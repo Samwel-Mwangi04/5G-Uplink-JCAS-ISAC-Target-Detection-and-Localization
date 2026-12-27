@@ -1,4 +1,4 @@
-# 5G-JCAS-Joint-Communication-and-Sensing
+# 5G-Uplink-JCAS-ISAC-Target-Detection-and-Localization
 This repository contains a MATLAB-based simulation of a Joint Communication and Sensing System (JCAS). The system utilizes both downlink and uplink signals generated using MATLAB 5G Toolbox on the n78 band using Time Division Duplexing (TDD), to perform both communication and sensing functions. Figure 1 and 2 shows the Self-Ambiguity Function (SAF) of the generated downlink signal and the Delay vs Doppler plot respectively.
 
 <p align="center">
