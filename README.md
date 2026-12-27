@@ -76,7 +76,8 @@ Figure 5 shows the Range-Doppler Map (RDM) of monostatic sensing using the uplin
   </tr>
 </table>
 
-## Detection Summary (Refer to the initial parameters of choice for the simulation in the code files, which can be varied)
+## Detection Summary
+Refer to the initial parameters of choice for the simulation in the code files regarding the initial BS, UE, Targets and Clutter locations. These parameters can be varied within the maximum unambiguous range limits.
 
 <table>
 <tr>
